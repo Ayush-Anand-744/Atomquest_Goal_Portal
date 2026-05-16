@@ -1,0 +1,16 @@
+{
+  "name": "atomquest-goal-portal-no-npm-fix",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AtomQuest Goal Setting and Tracking Portal - dependency-free static build",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Static project: no build step needed. Open index.html or run npm start.')\""
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
